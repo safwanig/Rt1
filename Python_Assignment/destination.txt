@@ -1,0 +1,4 @@
+This is the destination file.
+Python is easy to learn.
+Python is used for data analysis, web development and automation.
+Many people love Python because python code is simple to read.

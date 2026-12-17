@@ -1,0 +1,68 @@
+Step 1: Read CSV Files
+
+Employees:
+   EmpID   Name  DeptID  Salary
+0    101   Amit       1   60000
+1    102  Priya       2   50000
+2    103  Rahul       3   90000
+3    104  Sneha       1   55000
+4    105  Arjun       3   85000
+5    106   Neha       2   52000
+6    107  Karan       1   65000
+7    107  Karan       1   65000
+8    108  Meera       3   88000
+9    109  Rohit       2   48000
+
+Departments:
+   DeptID Department
+0       1         IT
+1       2         HR
+2       3    Finance
+
+Step 2: Remove Duplicates
+Duplicate rows found: 1
+   EmpID   Name  DeptID  Salary
+0    101   Amit       1   60000
+1    102  Priya       2   50000
+2    103  Rahul       3   90000
+3    104  Sneha       1   55000
+4    105  Arjun       3   85000
+5    106   Neha       2   52000
+6    107  Karan       1   65000
+8    108  Meera       3   88000
+9    109  Rohit       2   48000
+
+Step 3: Sort Data by Salary (Descending)
+   EmpID   Name  DeptID  Salary
+2    103  Rahul       3   90000
+8    108  Meera       3   88000
+4    105  Arjun       3   85000
+6    107  Karan       1   65000
+0    101   Amit       1   60000
+3    104  Sneha       1   55000
+5    106   Neha       2   52000
+1    102  Priya       2   50000
+9    109  Rohit       2   48000
+
+Step 4: Merge DataFrames
+   EmpID   Name  DeptID  Salary Department
+0    103  Rahul       3   90000    Finance
+1    108  Meera       3   88000    Finance
+2    105  Arjun       3   85000    Finance
+3    107  Karan       1   65000         IT
+4    101   Amit       1   60000         IT
+5    104  Sneha       1   55000         IT
+6    106   Neha       2   52000         HR
+7    102  Priya       2   50000         HR
+8    109  Rohit       2   48000         HR
+
+Step 5: Department-wise Employee Count
+Department
+Finance    3
+IT         3
+HR         3
+Name: count, dtype: int64
+
+Step 6: Pie chart saved as A_pie_chart.png
+Step 7: Bar chart saved as A_bar_chart.png
+Step 8: Merged data saved as merged_employees.xlsx

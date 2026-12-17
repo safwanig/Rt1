@@ -1,0 +1,26 @@
+$ python3 C_file_operations.py read
+(input given: sample.txt)
+Enter file name: Python is easy to learn.
+Python is used for data analysis, web development and automation.
+Many people love Python because python code is simple to read.
+
+
+$ cat destination.txt   # before append
+This is the destination file.
+
+$ python3 C_file_operations.py append
+(input given: sample.txt, destination.txt)
+Enter source file name: Enter destination file name: Data of sample.txt appended to destination.txt
+
+$ cat destination.txt   # after append
+This is the destination file.
+Python is easy to learn.
+Python is used for data analysis, web development and automation.
+Many people love Python because python code is simple to read.
+
+$ python3 C_file_operations.py find
+(input given: sample.txt, python)
+Enter file name: Enter word to search: The word 'python' occurs 4 times in sample.txt
+
+$ python3 C_file_operations.py delete
+Invalid Input
